@@ -1,0 +1,105 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    font-family: sans-serif;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    height: auto;
+    background-color: #080808ef;
+    padding: 6rem 1.5rem 1.5rem 1.5rem;
+}
+section h4{
+    color: gold;
+    padding: 1rem;
+    letter-spacing: 7px;
+}
+section h1{
+    color: #fff;
+    font-size: 50px;
+    margin-bottom: 1.5rem;
+}
+
+.table{
+    border: 1.5px solid #ffffff;
+    border-radius: 15px;
+    width: 100%;
+    text-align: justify;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+table{
+    width: 100%;
+}
+thead{
+    background: #20202066;
+    border-radius: 35px;
+}
+thead tr th{
+    color: #fff;
+    padding: 1rem;
+    border-radius: 35px;
+}
+.note{
+    display: none;
+}
+tbody{
+    text-align: left;
+    font-size: 15px;
+}
+tbody tr td{
+    color: #fff;
+    padding: 1rem 0.5rem;
+}
+
+img {
+    width: 50%;
+    height: 60px;
+}
+
+@media (max-width: 690px){ 
+    section{
+        width: 100%;
+        justify-content: left;
+        align-items: flex-start;
+        padding: 6rem 0.8rem 1.5rem 0.8rem;
+    }
+    table{
+        width: 280%;
+    }
+    thead{
+        background: #7e7e7ec7;
+        border-radius: 35px;
+    }
+    thead tr th{
+        color: #fff;
+        padding: 1rem;
+        border-radius: 35px;
+        font-size: 25px;
+        background: #0000008e;
+    }
+
+    tbody tr td{
+        color: #fff;
+        padding: 1rem 0.5rem;
+        font-size: 17px;
+    }
+    img {
+        width: 55%;
+        height: 60px;
+    }
+    .note{
+        display: block;
+        font-size: 15px;
+        color: #ffffff91;
+        padding: 0.5rem 1rem;
+    }
+}
